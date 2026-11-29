@@ -8,18 +8,12 @@ Ret-apo "[Rechtenfleth: akvoniveloj](https://script.google.com/a/~/macros/s/AKfy
 akvonivelon por elektita momento kaj krome la tempojn kaj altojn de la
 maksimumaj kaj minimumaj akvoniveloj de elektita tago.
 
-### Senrete funkciantaj versioj: `niveloj.html` kaj Android-apo "Niveloj"
+### Senrete funkcianta Android-apo "Niveloj"
 
-Dosiero `niveloj.html` enhavas kopion de la pretaj modeloj por pluraj lokoj.
-Ghi kalkulas akvonivelojn en via krozilo sen kontaktado al Guglo,
-datumprovizantoj au alia servilo.
-
-Por uzi tiun dosieron senrete, malfermu la [dosierpaghon de `niveloj.html`](./niveloj.html)
-kaj alklaku **Download raw file** (la sagon malsupren).
-Poste malfermu la elshutitan dosieron en via krozilo.
-
-Ankau Android-apo "[Niveloj](https://www.dropbox.com/scl/fi/cu98ho2gzbspgaf8q7t20/Niveloj.apk?rlkey=54mbco063ijhcx74sncndfnth&st=m8ak1j8a&dl=0)" enhavas kopion de la pretaj modeloj por pluraj lokoj.
-Ghi kalkulas akvonivelojn sen kontaktado al Guglo, datumprovizantoj au alia servilo. "Niveloj" estis kreita per AppMint disponigita de SmartrixLabs. Elshuto, instalo kaj uzo de la APK okazas je propra risko.
+Android-apo "[Niveloj](https://www.dropbox.com/scl/fi/cu98ho2gzbspgaf8q7t20/Niveloj.apk?rlkey=54mbco063ijhcx74sncndfnth&st=m8ak1j8a&dl=0)" enhavas kopion de la pretaj modeloj por pluraj lokoj.
+Per la harmona prezento de neegalajhoj ("HDdU") ghi kalkulas akvonivelojn sen kontaktado al Guglo, datumprovizantoj au alia servilo. Krome &ndash; per la harmona metodo &ndash; "Niveloj" povas prognozi akvonivelojn por lokoj, por kiuj estas
+harmonaj konstituantoj donitaj en [TICON-4](https://www.seanoe.org/data/00980/109129/) kaj pri kiuj ghis nun problemoj pri uzebleco ne estis rimarkataj. "Niveloj" estis kreita per AppMint 
+disponigita de SmartrixLabs. Elshuto, instalo kaj uzo de la APK okazas je propra risko.
 
 Estis kreitaj pliaj ret-apoj kun la sama celo kaj surbaze de la harmona prezento de neegalajhoj por aliaj lokoj:
 - "[Belum: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbwYKQYvG8XhRLoWLwzaNUlmbmF5rltLOVySPOghF-7qDxIlBSGbF0tslFoAxot-hc0e/exec)"
