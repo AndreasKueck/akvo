@@ -18,7 +18,7 @@ Por uzi tiun dosieron senrete, malfermu la [dosierpaghon de `niveloj.html`](./ni
 kaj alklaku **Download raw file** (la sagon malsupren).
 Poste malfermu la elshutitan dosieron en via krozilo.
 
-Ankau Android-apo "[Niveloj](https://www.dropbox.com/scl/fi/cu98ho2gzbspgaf8q7t20/Niveloj_v1.0.0_1795836275851.apk?rlkey=54mbco063ijhcx74sncndfnth&st=t9s9w97u&dl=0)" enhavas kopion de la pretaj modeloj por pluraj lokoj.
+Ankau Android-apo "[Niveloj](https://www.dropbox.com/scl/fi/cu98ho2gzbspgaf8q7t20/Niveloj.apk?rlkey=54mbco063ijhcx74sncndfnth&st=m8ak1j8a&dl=0)" enhavas kopion de la pretaj modeloj por pluraj lokoj.
 Ghi kalkulas akvonivelojn sen kontaktado al Guglo, datumprovizantoj au alia servilo. "Niveloj" estis kreita per AppMint disponigita de SmartrixLabs. Elshuto, instalo kaj uzo de la APK okazas je propra risko.
 
 Estis kreitaj pliaj ret-apoj kun la sama celo kaj surbaze de la harmona prezento de neegalajhoj por aliaj lokoj:
