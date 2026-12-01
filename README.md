@@ -10,10 +10,10 @@ maksimumaj kaj minimumaj akvoniveloj de elektita tago.
 
 ### Senrete funkcianta Android-apo "Niveloj"
 
-Android-apo "[Niveloj](https://www.dropbox.com/scl/fi/cu98ho2gzbspgaf8q7t20/Niveloj.apk?rlkey=54mbco063ijhcx74sncndfnth&st=1z7udqhp&dl=0)" enhavas kopion de la pretaj modeloj por pluraj lokoj.
+Android-apo "[Niveloj](https://www.dropbox.com/scl/fi/cu98ho2gzbspgaf8q7t20/Niveloj.apk?rlkey=54mbco063ijhcx74sncndfnth&st=1z7udqhp&dl=0)" (aktualigita en 2026-12-01) enhavas kopion de la pretaj modeloj por pluraj lokoj.
 Per la harmona prezento de neegalajhoj ("HDdU") ghi kalkulas akvonivelojn sen kontaktado al Guglo, datumprovizantoj au alia servilo. Krome &ndash; per la harmona metodo &ndash; "Niveloj" povas prognozi akvonivelojn por lokoj, por kiuj estas
 harmonaj konstituantoj donitaj en [TICON-4](https://www.seanoe.org/data/00980/109129/) kaj pri kiuj ghis nun problemoj pri uzebleco ne estis rimarkataj. "Niveloj" estis kreita per AppMint 
-disponigita de SmartrixLabs surbaze de dosiero [niveloj.html](https://www.dropbox.com/scl/fi/k7k87g4hjug88jr1ee8ez/niveloj.html?rlkey=c3wh1qv67chzabmpk3555f9kn&st=mlffc9p2&dl=0). Elshuto, instalo kaj uzo de la APK okazas je propra risko.
+disponigita de SmartrixLabs surbaze de dosiero [niveloj.html](https://www.dropbox.com/scl/fi/k7k87g4hjug88jr1ee8ez/niveloj.html?rlkey=c3wh1qv67chzabmpk3555f9kn&st=mlffc9p2&dl=0) (aktualigita en 2026-12-01). Elshuto, instalo kaj uzo de la APK okazas je propra risko.
 
 Estis kreitaj pliaj ret-apoj kun la sama celo kaj surbaze de la harmona prezento de neegalajhoj por aliaj lokoj:
 - "[Belum: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbwYKQYvG8XhRLoWLwzaNUlmbmF5rltLOVySPOghF-7qDxIlBSGbF0tslFoAxot-hc0e/exec)"
