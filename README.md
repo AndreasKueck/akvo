@@ -2,7 +2,7 @@
 
 Tiu chi GitHub-deponejo priskribas Guglo-Apoj-Skripto-projekton por neoficiala astronomia prognozo de
 akvoniveloj en Rechtenfleth lau la harmona prezento de neegalajhoj (germane: "harmonische Darstellung der Ungleichheiten", angle: "harmonic representation of inequalities").
-Koncerne germanajn lokojn prognozoj per la harmona prezento de neegalajhoj ordinare estas pli proksimaj al oficialaj prognozoj kaj al la realo, ol prognozoj per la harmona metodo (surbaze de ghi jen [ret-apo](https://script.google.com/a/~/macros/s/AKfycbzgeChQUzIlVM5wmtsrmwZkNNJUZgFLLPvtYkNztVaFhHHq2xp3NqImx2uolmQw_qBG4g/exec)).
+Koncerne germanajn lokojn prognozoj per la harmona prezento de neegalajhoj ordinare estas pli proksimaj al oficialaj prognozoj kaj al la realo, ol prognozoj per la harmona metodo (surbaze de ghi jen [ret-apo](https://script.google.com/a/~/macros/s/AKfycbzgeChQUzIlVM5wmtsrmwZkNNJUZgFLLPvtYkNztVaFhHHq2xp3NqImx2uolmQw_qBG4g/exec) kaj chi-rilata [GitHub-deponejo](https://github.com/AndreasKueck/maro)).
 
 Ret-apo "[Rechtenfleth: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbw1p6S3LyNaRTIcSu4myv3SP-ZzSX302erglMDh8R9wwq1ZRAHCwJ8Nb9q5t-Isl0aX/exec)" eligas la
 akvonivelon por elektita momento kaj krome la tempojn kaj altojn de la
