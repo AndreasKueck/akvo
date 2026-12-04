@@ -2,15 +2,17 @@
 
 Tiu chi GitHub-deponejo priskribas Guglo-Apoj-Skripto-projekton por neoficiala astronomia prognozo de
 akvoniveloj en Rechtenfleth lau la harmona prezento de neegalajhoj (germane: "harmonische Darstellung der Ungleichheiten", angle: "harmonic representation of inequalities").
-Koncerne germanajn lokojn prognozoj per la harmona prezento de neegalajhoj ordinare estas pli proksimaj al oficialaj prognozoj kaj al la realo, ol prognozoj per la harmona metodo (surbaze de ghi jen [ret-apo](https://script.google.com/a/~/macros/s/AKfycbzgeChQUzIlVM5wmtsrmwZkNNJUZgFLLPvtYkNztVaFhHHq2xp3NqImx2uolmQw_qBG4g/exec) kaj chi-rilata [GitHub-deponejo](https://github.com/AndreasKueck/maro)).
+Koncerne germanajn lokojn prognozoj per la harmona prezento de neegalajhoj ordinare estas pli proksimaj al oficialaj prognozoj kaj al la realo, ol prognozoj per la harmona metodo.
 
 Ret-apo "[Rechtenfleth: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbw1p6S3LyNaRTIcSu4myv3SP-ZzSX302erglMDh8R9wwq1ZRAHCwJ8Nb9q5t-Isl0aX/exec)" eligas la
 akvonivelon por elektita momento kaj krome la tempojn kaj altojn de la
 maksimumaj kaj minimumaj akvoniveloj de elektita tago.
 
+[Tiu GitHub-gisto](https://gist.github.com/AndreasKueck/a62016ed4c3efaa477691de06af8d794) listigas la ret-apon kaj aliajn aplikojn de sama au simila celo au por ankau aliaj lokoj.
+
 ### Senrete funkcianta Android-apo "Niveloj"
 
-Android-apo "[Niveloj](https://www.dropbox.com/scl/fi/cu98ho2gzbspgaf8q7t20/Niveloj.apk?rlkey=54mbco063ijhcx74sncndfnth&st=1z7udqhp&dl=0)" (aktualigita en 2026-12-03) enhavas kopion de la pretaj modeloj por pluraj lokoj.
+Android-apo "[Niveloj](https://www.dropbox.com/scl/fi/cu98ho2gzbspgaf8q7t20/Niveloj.apk?rlkey=54mbco063ijhcx74sncndfnth&st=1z7udqhp&dl=0)" (aktualigita en 2026-12-04) enhavas kopion de la pretaj modeloj por pluraj lokoj.
 Per la harmona prezento de neegalajhoj ("HDdU") ghi kalkulas akvonivelojn sen kontaktado al Guglo, datumprovizantoj au alia servilo. Krome &ndash; per la harmona metodo &ndash; "Niveloj" povas prognozi akvonivelojn por lokoj, por kiuj estas
 harmonaj konstituantoj donitaj en [TICON-4](https://www.seanoe.org/data/00980/109129/) kaj pri kiuj ghis nun problemoj pri uzebleco ne estis rimarkataj. "Niveloj" estis kreita per AppMint 
 disponigita de SmartrixLabs surbaze de dosiero [niveloj.html](https://www.dropbox.com/scl/fi/k7k87g4hjug88jr1ee8ez/niveloj.html?rlkey=c3wh1qv67chzabmpk3555f9kn&st=mlffc9p2&dl=0) (aktualigita en 2026-12-01). Elshuto, instalo kaj uzo de la APK okazas je propra risko.
