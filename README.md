@@ -367,7 +367,7 @@ validigo de tiu etendo.
 
 ## Chi-rilataj Snapchat-lensoj
 
-Jenaj Snapchat-lensoj montras akvonivelojn prognozitajn per la harmona prezento de neegalajhoj:
+Jenaj Snapchat-lensoj montras akvonivelojn prognozitajn per la harmona prezento de neegalajhoj. Uzanto enigu daton, horon kaj minuton lau Universala Tempo Kunordigita (UTK). Ekzemplo: `202704271345` specifas la 27an de Aprilo 2027 13:45 UTK.
 
 - [Akvoniveloj](https://www.snapchat.com/lens/ca26de21a63f4056a5296b834ff293ee) (pri Rechtenfleth; tiurilata [GitHub-deponejo](https://github.com/AndreasKueck/lensstudioakvonivelojdato))
 - [Arto de navigacio](https://www.snapchat.com/lens/3b5d64d98f0743ff9fffa5b96f101684) (pri Elsfleth Ohrt)
