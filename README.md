@@ -1,5 +1,20 @@
 # Ret-apo "Rechtenfleth: akvoniveloj" kaj Android-apo "Niveloj"
 
+## Enhavo
+
+- [Enkonduko](#enkonduko)
+- [Senrete funkcianta Android-apo "Niveloj"](#senrete-funkcianta-android-apo-niveloj)
+- [Ret-apoj por aliaj lokoj](#ret-apoj-por-aliaj-lokoj)
+- [Fonto de la analizitaj akvonivelaj mezurvaloroj](#fonto-de-la-analizitaj-akvonivelaj-mezurvaloroj)
+- [Dosieroj kaj dependajho](#dosieroj-kaj-dependajho)
+- [Ripeti la analizon](#ripeti-la-analizon)
+- [Instali la ret-apon](#instali-la-ret-apon)
+- [Reprodukteblo kaj fontoj](#reprodukteblo-kaj-fontoj)
+- [Chi-rilataj Snapchat-lensoj](#chi-rilataj-snapchat-lensoj)
+- [Gravaj limoj](#gravaj-limoj)
+
+## Enkonduko
+
 Tiu chi GitHub-deponejo priskribas Guglo-Apoj-Skripto-projekton por neoficiala astronomia prognozo de
 akvoniveloj en Rechtenfleth lau la harmona prezento de neegalajhoj (germane: "harmonische Darstellung der Ungleichheiten", angle: "harmonic representation of inequalities").
 Koncerne germanajn lokojn prognozoj per la harmona prezento de neegalajhoj ordinare estas pli proksimaj al oficialaj prognozoj kaj al la realo, ol prognozoj per la harmona metodo.
@@ -10,12 +25,14 @@ maksimumaj kaj minimumaj akvoniveloj de elektita tago.
 
 [Tiu GitHub-gisto](https://gist.github.com/AndreasKueck/a62016ed4c3efaa477691de06af8d794) listigas la ret-apon kaj aliajn aplikojn de sama au simila celo au por ankau aliaj lokoj.
 
-### Senrete funkcianta Android-apo "Niveloj"
+## Senrete funkcianta Android-apo "Niveloj"
 
 Android-apo "[Niveloj](https://www.dropbox.com/scl/fi/cu98ho2gzbspgaf8q7t20/Niveloj.apk?rlkey=54mbco063ijhcx74sncndfnth&st=1z7udqhp&dl=0)" (aktualigita en 2026-12-08) enhavas kopion de la pretaj modeloj por pluraj lokoj.
 Per la harmona prezento de neegalajhoj ("HDdU") ghi kalkulas akvonivelojn sen kontaktado al Guglo, datumprovizantoj au alia servilo. Krome &ndash; per la harmona metodo &ndash; "Niveloj" povas prognozi akvonivelojn por lokoj, por kiuj estas
 harmonaj konstituantoj donitaj en [TICON-4](https://www.seanoe.org/data/00980/109129/) kaj pri kiuj ghis nun problemoj pri uzebleco ne estis rimarkataj. "Niveloj" estis kreita per AppMint 
 disponigita de SmartrixLabs surbaze de dosiero [niveloj.html](https://www.dropbox.com/scl/fi/k7k87g4hjug88jr1ee8ez/niveloj.html?rlkey=c3wh1qv67chzabmpk3555f9kn&st=mlffc9p2&dl=0) (aktualigita en 2026-12-08). Elshuto, instalo kaj uzo de la APK okazas je propra risko.
+
+## Ret-apoj por aliaj lokoj
 
 Estis kreitaj pliaj ret-apoj kun la sama celo kaj surbaze de la harmona prezento de neegalajhoj por aliaj lokoj:
 - "[Belum: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbwYKQYvG8XhRLoWLwzaNUlmbmF5rltLOVySPOghF-7qDxIlBSGbF0tslFoAxot-hc0e/exec)"
@@ -93,6 +110,9 @@ la apartaj modeloj de tiuj okazajhoj. Ili ne nepre ekzakte
 koincidas kun la ekstremoj de la interpolita akvonivela kurbo.
 
 ## Dosieroj kaj dependajho
+
+<details>
+<summary>Dosierarbo</summary>
 
 ```text
 akvo/
@@ -237,6 +257,8 @@ akvo/
 - [`aliaj_lokoj/otterndorf`](aliaj_lokoj/otterndorf/): pri Otterndorf:<br>`aliaj_lokoj/otterndorf/analizo/hddu.gs` kaj `aliaj_lokoj/otterndorf/retapo/Code.gs` estas programitaj kun modifoj, nome kun konsidero je tio, ke tempajn brechojn havas la serio de la analizitaj akvonivelaj mezurvaloroj venantaj de [staciaj datumoj de Otterndorf, numero 5990011](https://pegelonline.wsv.de/gast/stammdaten?pegelnr=5990011);<br>jen ret-apo "[Otterndorf: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbxYD6-T92Png1jSSJ8nV1P7-PLL9-aI_t95G0B4I_VCJtB7geKNKlFE8X68KMPsnfSk/exec)".
 - [`aliaj_lokoj/papenburg`](aliaj_lokoj/papenburg/): pri Papenburg:<br>`aliaj_lokoj/papenburg/analizo/hddu.gs` kaj `aliaj_lokoj/pepenburg/retapo/Code.gs` estas programitaj kun modifoj, nome kun konsidero je tio, ke tempajn brechojn havas la serio de la analizitaj akvonivelaj mezurvaloroj venantaj de [staciaj datumoj de Papenburg, numero 3790010](https://pegelonline.wsv.de/gast/stammdaten?pegelnr=3790010);<br>jen ret-apo "[Papenburg: akvoniveloj](https://script.google.com/macros/s/AKfycbwGAUAULHxlc9ETGTuYQMGaBENda7gXAC9qRi8G8cyJiJk3npeqZZ_nKJom8vOO05CEhQ/exec)".
 - [`aliaj_lokoj/wilhelmshaven`](aliaj_lokoj/wilhelmshaven/): pri Wilhelmshaven &ndash; Alter Vorhafen:<br>La programoj estas analogaj al tiuj pri Rechtenfleth; la analizitaj akvonivelaj mezurvaloroj venas de [staciaj datumoj de Wilhelmshaven Alter Vorhafen, numero 9440020](https://pegelonline.wsv.de/gast/stammdaten?pegelnr=9440020);<br>jen ret-apo "[Wilhelmshaven ‒ Alter Vorhafen: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbzAR1q8kD4qGaxGNSrn7D_kSkEik7XbE9Dy8Msd0a9DZZAi5XT6vH4JBXZ7ar432AIbdg/exec)".
+
+</details>
 
 La analizo uzas **Astronomy Engine 2.1.19** de Don Cross:
 
