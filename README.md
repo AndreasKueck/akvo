@@ -23,7 +23,7 @@ Ret-apo "[Rechtenfleth: akvoniveloj](https://script.google.com/a/~/macros/s/AKfy
 akvonivelon por elektita momento kaj krome la tempojn kaj altojn de la
 maksimumaj kaj minimumaj akvoniveloj de elektita tago.
 
-[Tiu GitHub-gisto](https://gist.github.com/AndreasKueck/a62016ed4c3efaa477691de06af8d794) listigas la ret-apon kaj aliajn aplikojn de sama au simila celo au por ankau aliaj lokoj.
+[Tiu GitHub-gisto](https://gist.github.com/AndreasKueck/a62016ed4c3efaa477691de06af8d794) listigas la ret-apon kaj aliajn apojn de sama au simila celo au por ankau aliaj lokoj.
 
 ## Senrete funkcianta Android-apo "Niveloj"
 
