@@ -39,6 +39,7 @@ Estis kreitaj pliaj ret-apoj kun la sama celo kaj surbaze de la harmona prezento
 - "[Bremen ‒ Oslebshausen: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbwMCbCHyS0efZdNoQ1ThOqyEEOjQ27PporNrxoED3J3N0PLXnG5o0WJ3f8TvFWVzNq_bw/exec)"
 - "[Bremerhaven ‒ Alter Leuchtturm: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbwhrCptnMjEJhwO5PraT78B_md-0yBp_uEHWluGCF5x39fTHk8cdiK74j1lufHLa1sc/exec)"
 - "[Bremervörde: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbyEGdBNs6A7V9TTm5XicPGa8ai3B3m4iP-JBaY0D3NeoEbGWSdlFMU1NOlwwSgw3NK5/exec)"
+- "[Büsum: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbxpPpFjHL1vC1FCPHhBcXrneB3rrcxHdBMlzey3lLpMllvGiDQagI2Vgn-z2KNQ4dJN/exec)"
 - "[Cape d'Or: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbwLg10h9pXC95lafWaZ0Z0hTJJ1rwtbXZUxCjPaH-pZIZ4-FBzaMgcHWz1mNVm-8ZkDsw/exec)"
 - "[Cuxhaven ‒ Steubenhöft: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbwKllsiz0caZM_nTfrmgXHnggm5Go8bxin5h6yhkjjHa2-myTmRu7fDIbNZxsVo4aZp8Q/exec)"
 - "[Elsfleth Ohrt: akvoniveloj](https://script.google.com/a/~/macros/s/AKfycbymzldC7yNgGHjzjRIMLC9ituSb08VITchFJWg24o55AtuCowpipnmQCUU-K8JieiAJ/exec)"
